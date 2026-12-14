@@ -1,0 +1,64 @@
+
+{% extends "templates/web.html" %}
+
+{% block title %}Checkout - ClickZen{% endblock %}
+
+{% block page_content %}
+{% include "templates/includes/clickzen_nav.html" %}
+
+<div class="clickzen-checkout">
+
+    <h1>Checkout</h1>
+<p>Enter your details to place your order.</p>
+
+<a href="/shop">← Continue Shopping</a>
+
+<a href="/cart">← Back to Shopping Cart</a>
+    <div class="checkout-layout">
+
+        <div class="checkout-form">
+            <h2>Customer Details</h2>
+
+            <form id="checkout-form">
+
+                <label>Full Name</label>
+                <input type="text" id="customer-name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="customer-email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="customer-phone" required>
+
+                <label>Delivery Address</label>
+                <textarea id="delivery-address" rows="4" required></textarea>
+
+                <label>City</label>
+                <input type="text" id="delivery-city" required>
+
+                <label>State</label>
+                <input type="text" id="delivery-state" required>
+
+                <label>Postal Code</label>
+                <input type="text" id="delivery-pincode" required>
+
+                <button type="submit">Place Order</button>
+
+            </form>
+        </div>
+
+        <div id="checkout-summary">
+            <h2>Order Summary</h2>
+            <p>Loading cart...</p>
+        </div>
+
+    </div>
+
+</div>
+
+<link rel="stylesheet"
+      href="/assets/clickzen_rental/css/shop.css">
+
+<script src="/assets/clickzen_rental/js/checkout.js?v=2"></script>
+
+{% endblock %}

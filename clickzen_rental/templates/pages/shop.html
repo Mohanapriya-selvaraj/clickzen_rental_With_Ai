@@ -1,0 +1,46 @@
+{% extends "templates/web.html" %}
+
+{% block title %}ClickZen Store{% endblock %}
+
+{% block page_content %}
+{% include "templates/includes/clickzen_nav.html" %}
+
+<section class="cz-hero">
+    <div class="cz-hero-inner">
+        <div class="cz-hero-logo">
+            <img src="/assets/clickzen_rental/images/clickzen_logo.png"
+                 alt="ClickZen"
+                 onerror="this.parentElement.style.display='none'">
+        </div>
+        <div class="cz-hero-text">
+            <h1 aria-label="Photography Gear for Every Story"><span id="cz-typed-text">Photography Gear for Every Story</span><span class="cz-cursor"></span></h1>
+            <p>Cameras, lenses and accessories. Capture. Create. More.</p>
+            <a href="#product-list" class="cz-hero-button">Shop Now</a>
+        </div>
+    </div>
+</section>
+
+<div class="clickzen-shop">
+    <div class="cz-section-title">
+        <span class="cz-section-label">ClickZen Store</span>
+        <h2>Our <span class="cz-accent">Collection</span></h2>
+        <div class="cz-section-divider">
+            <span class="cz-divider-line"></span>
+            <span class="cz-divider-icon">📷</span>
+            <span class="cz-divider-line"></span>
+        </div>
+        <p>Handpicked cameras, lenses and accessories for every photographer</p>
+    </div>
+
+    <div id="product-list" class="product-grid">
+        <p>Loading products...</p>
+    </div>
+</div>
+
+<link rel="stylesheet"
+      href="/assets/clickzen_rental/css/shop.css?v=19">
+
+<script src="/assets/clickzen_rental/js/shop.js?v=5"></script>
+<script src="/assets/clickzen_rental/js/clickzen_hero.js?v=1"></script>
+
+{% endblock %}

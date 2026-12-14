@@ -1,0 +1,23 @@
+
+{% extends "templates/web.html" %}
+
+{% block title %}Shopping Cart - ClickZen{% endblock %}
+
+{% block page_content %}
+{% include "templates/includes/clickzen_nav.html" %}
+
+<div class="clickzen-cart">
+    <h1>Shopping Cart</h1>
+    <p>Review your selected products</p>
+
+    <div id="cart-items">
+        <p>Loading your cart...</p>
+    </div>
+</div>
+
+<link rel="stylesheet"
+      href="/assets/clickzen_rental/css/shop.css">
+
+<script src="/assets/clickzen_rental/js/cart.js"></script>
+
+{% endblock %}

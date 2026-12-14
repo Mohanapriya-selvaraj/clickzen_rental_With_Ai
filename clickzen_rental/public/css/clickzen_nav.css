@@ -1,0 +1,152 @@
+/* ===== Hide Frappe's default top bar and footer on ClickZen pages ===== */
+body:has(.cz-nav) > header.navbar,
+body:has(.cz-nav) .navbar.navbar-light,
+body:has(.cz-nav) .web-footer,
+body:has(.cz-nav) footer {
+    display: none !important;
+}
+
+/* ===== Make ClickZen pages use the full screen width ===== */
+body:has(.cz-nav) main.container,
+body:has(.cz-nav) .page-content-wrapper,
+body:has(.cz-nav) .page_content,
+body:has(.cz-nav) .container {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-top: 0 !important;
+}
+
+body:has(.cz-nav) .clickzen-shop,
+body:has(.cz-nav) .clickzen-cart,
+body:has(.cz-nav) .clickzen-checkout,
+body:has(.cz-nav) .clickzen-product-details {
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+/* ===== The ClickZen navigation bar ===== */
+.cz-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    margin: 0 0 20px;
+    background: #ffffff;
+    border-bottom: 3px solid #1d4ed8;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+}
+
+.cz-nav-brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.cz-nav-logo {
+    height: 48px;
+    width: auto;
+    display: block;
+}
+
+.cz-nav-brand-text {
+    color: #172554;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.cz-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.cz-nav-links a {
+    color: #172554;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.cz-nav-links a:hover {
+    color: #1d4ed8;
+}
+
+.cz-nav-badge {
+    display: inline-block;
+    min-width: 22px;
+    padding: 1px 7px;
+    margin-left: 4px;
+    background: #1d4ed8;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    border-radius: 999px;
+}
+
+@media (max-width: 700px) {
+    .cz-nav {
+        padding: 8px 14px;
+    }
+    .cz-nav-logo {
+        height: 38px;
+    }
+    .cz-nav-links {
+        gap: 16px;
+    }
+    body:has(.cz-nav) .clickzen-shop,
+    body:has(.cz-nav) .clickzen-cart,
+    body:has(.cz-nav) .clickzen-checkout,
+    body:has(.cz-nav) .clickzen-product-details {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+}
+
+
+/* ===== Bigger navigation (v3) ===== */
+.cz-nav {
+    padding: 14px 40px;
+}
+
+.cz-nav-logo {
+    height: 64px;
+}
+
+.cz-nav-links {
+    gap: 36px;
+}
+
+.cz-nav-links a {
+    font-size: 19px;
+}
+
+.cz-nav-badge {
+    font-size: 13px;
+    min-width: 24px;
+    padding: 2px 8px;
+}
+
+@media (max-width: 700px) {
+    .cz-nav {
+        padding: 10px 14px;
+    }
+    .cz-nav-logo {
+        height: 46px;
+    }
+    .cz-nav-links {
+        gap: 18px;
+    }
+    .cz-nav-links a {
+        font-size: 16px;
+    }
+}

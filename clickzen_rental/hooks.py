@@ -16,7 +16,7 @@ scheduler_events = {
         "clickzen_rental.tasks.daily_rental_job"
     ]
 }
-
+doctype_list_js = {"Rental Booking": "public/js/rental_booking_list.js"}
 # Apps
 # ------------------
 
