@@ -1,0 +1,112 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "creation": "2026-12-12 16:57:18.029032",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "general_section",
+  "rental_warehouse",
+  "rental_price_list",
+  "minimum_rental_days",
+  "grace_period_days",
+  "overdue_charge_type",
+  "overdue_charge",
+  "security_deposit_required",
+  "default_security_deposit",
+  "check_pdrh",
+  "rental_collection_account"
+ ],
+ "fields": [
+  {
+   "fieldname": "rental_warehouse",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Rental Warehouse",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rental_price_list",
+   "fieldtype": "Link",
+   "label": "Rental Price List",
+   "options": "Price List",
+   "reqd": 1
+  },
+  {
+   "fieldname": "minimum_rental_days",
+   "fieldtype": "Int",
+   "label": "Minimum Rental Days"
+  },
+  {
+   "fieldname": "grace_period_days",
+   "fieldtype": "Int",
+   "label": "Grace Period (Days)"
+  },
+  {
+   "fieldname": "overdue_charge_type",
+   "fieldtype": "Select",
+   "label": "Overdue Charge Type",
+   "options": "Fixed\nPer Day"
+  },
+  {
+   "fieldname": "overdue_charge",
+   "fieldtype": "Currency",
+   "label": "Overdue Charge"
+  },
+  {
+   "default": "0",
+   "fieldname": "security_deposit_required",
+   "fieldtype": "Check",
+   "label": "Security Deposit Required"
+  },
+  {
+   "fieldname": "default_security_deposit",
+   "fieldtype": "Currency",
+   "label": "Default Security Deposit"
+  },
+  {
+   "default": "0",
+   "fieldname": "check_pdrh",
+   "fieldtype": "Check",
+   "label": "Deposit Non-Refundable on Cancellation"
+  },
+  {
+   "fieldname": "general_section",
+   "fieldtype": "Section Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "rental_collection_account",
+   "fieldtype": "Link",
+   "label": "Rental Collection Account",
+   "options": "Account"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-08 01:23:14.695353",
+ "modified_by": "Administrator",
+ "module": "Clickzen Rental",
+ "name": "Rental Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
