@@ -5,6 +5,18 @@ app_description = "Rental Management"
 app_email = "mohanapriya969847@gmail.com"
 app_license = "mit"
 
+doc_events = {
+    "Item": {
+        "validate": "clickzen_rental.validation.validate_item"
+    }
+}
+
+scheduler_events = {
+    "daily": [
+        "clickzen_rental.tasks.daily_rental_job"
+    ]
+}
+
 # Apps
 # ------------------
 

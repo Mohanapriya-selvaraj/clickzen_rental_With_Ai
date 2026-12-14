@@ -1,0 +1,160 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-03 18:26:23.385344",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "column_break_dbqn",
+  "item",
+  "serial_no",
+  "rent_per_day",
+  "amount",
+  "checked_out_on",
+  "checkout_condition",
+  "checked_in_on",
+  "checkin_condition",
+  "condition_change_reason",
+  "damage_charges",
+  "checkout_photo",
+  "checkin_photo",
+  "ai_analysis_result",
+  "ai_verification_status",
+  "ai_verified_by",
+  "ai_verified_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "serial_no",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Serial No",
+   "options": "Serial No",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "item.custom_rent_per_day",
+   "fieldname": "rent_per_day",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Rent Per Day",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "checked_out_on",
+   "fieldtype": "Datetime",
+   "label": "Checked Out On"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "checkout_condition",
+   "fieldtype": "Select",
+   "label": "Checkout Condition",
+   "options": "Excellent\nGood\nAverage\nPoor\nDamaged"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "checked_in_on",
+   "fieldtype": "Datetime",
+   "label": "Checked In On"
+  },
+  {
+   "fieldname": "column_break_dbqn",
+   "fieldtype": "Column Break",
+   "options": "Excellent\nGood\nDamaged"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "checkin_condition",
+   "fieldtype": "Select",
+   "label": "Checkin Condition",
+   "options": "Excellent\nGood\nAverage\nPoor\nDamaged"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "condition_change_reason",
+   "fieldtype": "Small Text",
+   "label": "Condition Change Reason"
+  },
+  {
+   "fieldname": "damage_charges",
+   "fieldtype": "Currency",
+   "label": "Damage Charges"
+  },
+  {
+   "fieldname": "checkout_photo",
+   "fieldtype": "Attach Image",
+   "label": "Checkout Photo",
+   "allow_on_submit": 1
+  },
+  {
+   "fieldname": "checkin_photo",
+   "fieldtype": "Attach Image",
+   "label": "Checkin Photo",
+   "allow_on_submit": 1
+  },
+  {
+   "fieldname": "ai_analysis_result",
+   "fieldtype": "Long Text",
+   "label": "AI Analysis Result",
+   "read_only": 1,
+   "allow_on_submit": 1
+  },
+  {
+   "fieldname": "ai_verification_status",
+   "fieldtype": "Select",
+   "label": "AI Verification Status",
+   "options": "Pending\nConfirmed\nRejected",
+   "default": "Pending",
+   "allow_on_submit": 1
+  },
+  {
+   "fieldname": "ai_verified_by",
+   "fieldtype": "Link",
+   "label": "AI Verified By",
+   "options": "User",
+   "read_only": 1,
+   "allow_on_submit": 1
+  },
+  {
+   "fieldname": "ai_verified_on",
+   "fieldtype": "Datetime",
+   "label": "AI Verified On",
+   "read_only": 1,
+   "allow_on_submit": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-05 14:55:07.422751",
+ "modified_by": "Administrator",
+ "module": "Clickzen Rental",
+ "name": "Rental Booking Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
